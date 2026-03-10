@@ -1,0 +1,1 @@
+# fala-seo-analyzer-ui
